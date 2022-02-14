@@ -4,34 +4,11 @@ OctopusPro is a simple and efficient way to run and grow your mobile service bus
 
 What are OctopusPro Features?
 
-Lead management 
-Booking and Scheduling 
-Live Reporting 
-Built-in CRM and compliant management 
-Fleet and workforce management 
-Invoicing and quoting 
-Integrated accounting 
-Customer-facing application 
+Lead management, Booking and Scheduling, Live Reporting, Built-in CRM and compliant management, Fleet and workforce management, Invoicing and quoting, Integrated accounting, and Customer-facing application 
 
 What are OctopusPro Industries and Services?
 
-Animal Care
-Beauty Therapy 
-Home maintenance 
-Real Estate 
-Health
-Office support services 
-Non-profits 
-Enterprise 
-Education
-Entertainment 
-Transportation 
-Sports 
-Automotive 
-Trades and services 
-Service management 
-Cleaning 
-Hospitality 
+Animal Care, Beauty Therapy, Home maintenance, Real Estate, Health, Office support services, Non-profits, Enterprise, Education, Entertainment, Transportation, Sports, Automotive, Trades and services, Service management, Cleaning ,and Hospitality 
 
 What are the Benefits of OctopusPro?
 
@@ -53,19 +30,11 @@ Field service management made it easy to manage staff on the move and customers 
 
 What is marketing automation in OctopusPro?
 
-Dynamic scoring 
-Lead generation 
-Closing sales 
-Distribution 
-Qualificatopm and nurturing 
+Dynamic scoring, Lead generation, Closing sales, Distribution, and Qualification and nurturing 
 
 What is the pricing of OctopusPro?
 
-Monthly 
-Annual, save 20%
-Starter for owner-operators, 2 users, 1 admin, 1 fieldworker, 29$ per month.
-Most popular, unlimited, established, for established teams 5$, per fieldworker per month 50$, per admin per month. 
-Corporate for large teams, contact us, unlimited. 
+Monthly./ Annual., save 20%./ Starter for owner-operators, 2 users, 1 admin, 1 fieldworker, 29$ per month./ Most popular, unlimited, established, for established teams 5$, per fieldworker per month 50$, per admin per month./ Corporate for large teams, contact us, unlimited. 
 
 
 
