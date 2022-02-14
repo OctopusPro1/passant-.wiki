@@ -24,13 +24,13 @@ Office support services
 Non-profits 
 Enterprise 
 Education
-Entertiament 
+Entertainment 
 Transportation 
 Sports 
-Automative 
+Automotive 
 Trades and services 
 Service management 
-Clenaing 
+Cleaning 
 Hospitality 
 
 What are the Benefits of OctopusPro?
@@ -47,11 +47,11 @@ Superior workforce management. let your field workers so completely mobile, allo
 
 Streamline your business, OctopusPro is a professional cloud-based mobile service management software with all the features and tools you need to grow your business, it offers unlimited users and 24/7 support, not to mention the security and reliability you'd expect from being in the cloud. 
 
-Manage your mobile workforce with ease. OctopusPro field service management software can be used for any mobile service industry, from cleaning, to gardening, mowing, locksmiths, pool care, plumbing, antennas, dog washing, babysitting, car detailing removals, skip bins, private tutoring, security, painting, ticing, heating and cooling, solar system installation, pest control, or whatever it may be that your business offers as a service to its clients. OctopusPro is also ideal for real estate agents and builders to manage contractors that work on properties they manage. 
+Manage your mobile workforce with ease. OctopusPro field service management software can be used for any mobile service industry, from cleaning, to gardening, mowing, locksmiths, pool care, plumbing, antennas, dog washing, babysitting, car detailing removals, skip bins, private tutoring, security, painting, tiling, heating and cooling, solar system installation, pest control, or whatever it may be that your business offers as a service to its clients. OctopusPro is also ideal for real estate agents and builders to manage contractors that work on properties they manage. 
 
 Field service management made it easy to manage staff on the move and customers with ease one revolutionary field service management software. 
 
-What is marketing automation?
+What is marketing automation in OctopusPro?
 
 Dynamic scoring 
 Lead generation 
@@ -61,18 +61,11 @@ Qualificatopm and nurturing
 
 What is the pricing of OctopusPro?
 
-
-
-
-Lead management 
-Booking and Scheduling 
-Live to report 
-Built-in CRM and compliant management 
-Fleet and workforce managment 
-Invoicing and quoting 
-Integrated accounting 
-Customer-facing application 
-
+Monthly 
+Annual, save 20%
+Starter for owner-operators, 2 users, 1 admin, 1 fieldworker, 29$ per month.
+Most popular, unlimited, established, for established teams 5$, per fieldworker per month 50$, per admin per month. 
+Corporate for large teams, contact us, unlimited. 
 
 
 
