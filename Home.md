@@ -4,7 +4,7 @@ OctopusPro is a simple and efficient way to run and grow your mobile service bus
 
 What are OctopusPro Features?
 
-Lead management, Booking and Scheduling, Live Reporting, Built-in CRM and compliant management, Fleet and workforce management, Invoicing and quoting, Integrated accounting, and Customer-facing application 
+Lead management, Booking and Scheduling, Live Reporting, Built-in CRM and compliant management, Fleet and workforce management, Invoicing and quoting, Integrated accounting, and Customer-facing application.
 
 What are OctopusPro Industries and Services?
 
@@ -36,12 +36,6 @@ What is the pricing of OctopusPro?
 
 Monthly./ Annual., save 20%./ Starter for owner-operators, 2 users, 1 admin, 1 fieldworker, 29$ per month./ Most popular, unlimited, established, for established teams 5$, per fieldworker per month 50$, per admin per month./ Corporate for large teams, contact us, unlimited. 
 
+What is the Reviews of OctopusPro?
 
-
-
-
-
-
-
-
-
+Great User Experience, 2018 Award, awarded by Finances Online. 
